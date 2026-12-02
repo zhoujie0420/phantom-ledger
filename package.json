@@ -1,0 +1,10 @@
+{
+  "name": "phantom-ledger",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Haunted Subscription & Budget Exorcist — Kiroween 2026 Costume Contest",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "license": "MIT"
+}

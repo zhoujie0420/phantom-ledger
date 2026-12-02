@@ -1,0 +1,11 @@
+{
+  "name": "Run PhantomLedger unit tests on engine edits",
+  "when": {
+    "type": "fileEdited",
+    "patterns": ["src/**/*.mjs", "tests/**/*.mjs"]
+  },
+  "then": {
+    "type": "runCommand",
+    "command": "npm test"
+  }
+}
